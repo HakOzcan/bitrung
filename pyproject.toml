@@ -9,7 +9,9 @@ authors = [
     { name = "Hakan Özcan", email = "122551584+HakOzcan@users.noreply.github.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "pydantic>=2.14.4",
+]
 
 [project.scripts]
 bitrung = "bitrung:main"
