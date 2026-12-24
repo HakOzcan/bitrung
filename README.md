@@ -13,7 +13,7 @@ Each version you pick is one rung of it, hence the name.
 ## Roadmap
 
 - [x] Project setup
-- [ ] Settings and encode plan
+- [x] Settings and encode plan
 - [ ] Running ffmpeg: progress, pause and resume
 - [ ] Job queue that survives restarts
 - [ ] Metadata: TMDB, OMDb and IMDb IDs
